@@ -2,6 +2,8 @@
 
 **Analiza rentowności kanałów sprzedaży i kategorii produktowych polskiego e-commerce drogeryjno-perfumeryjnego.**
 
+> **EN summary:** Power BI profitability model for a Polish beauty e-commerce company (synthetic data): 24,950 orders, PLN 9.17m revenue, 8 sales channels. Star schema (3 fact and 4 dimension tables), DAX P&L waterfall down to EBITDA with shared-cost allocation. Findings: the main marketplace channel (Allegro) runs at −10.1% contribution margin after fees and marketing; devices & accessories bring 36% of revenue but only 19.8% of gross profit because of an 18% return rate.
+
 Projekt portfolio. Dane są w pełni syntetyczne — nazwy firm, marek i klientów są fikcyjne.
 
 ![Dashboard — Przegląd](01_przeglad.png)
