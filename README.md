@@ -16,7 +16,7 @@ Projekt portfolio. Dane są w pełni syntetyczne — nazwy firm, marek i klient�
 |-----|---------|
 | Przychód netto | 9,17M PLN |
 | Marża brutto | 32,7% |
-| EBITDA | –296K PLN (–3,5%) |
+| EBITDA | –296K PLN (–3,2%) |
 | Zamówień | 24 950 |
 | Kanałów sprzedaży | 8 (online + offline + B2B) |
 | Kategorii produktowych | 6 (225 SKU) |
@@ -106,12 +106,20 @@ Kluczowe wyzwanie projektu: OpEx w źródle jest na poziomie miesięcznym, ale p
 
 ---
 
+## Uruchomienie
+
+- Otwórz `Luna_beauty.pbix` w Power BI Desktop (darmowa wersja wystarczy).
+- Źródło danych: `Luna_Beauty_2024_dataset.xlsx` w tym samym katalogu; jeśli Power BI poprosi o ścieżkę, wskaż ten plik i odśwież model (Home → Refresh).
+- Bez Power BI: trzy strony dashboardu są jako obrazy w README, a surowe dane w arkuszach xlsx (Orders / Products / Customers / Returns / OpEx).
+
+---
+
 ## Wnioski analityczne — szczegóły
 
 | # | Wniosek | Sygnał | Metryka |
 |---|---------|--------|---------|
 | 1 | Urządzenia i akcesoria zjadają zysk | 🔴 | 36% przychodów → 19,8% zysku, 18% zwrotów |
-| 2 | Allegro — po prowizjach bliskie zera | 🔴 | CM –10,1%, prowizje 17% + marketing + zwroty |
+| 2 | Allegro — po prowizjach i marketingu wyraźnie ujemne | 🔴 | CM –10,1%, prowizje 17% + marketing + zwroty |
 | 3 | Instagram Shop — marketing bez konwersji | 🔴 | 6% przychodów, ~29% budżetu FB/IG Ads, CM –20% |
 | 4 | B2B — wolumen bez zysku | 🟡 | Marża brutto 20,7% vs B2C 36%, rabaty 18–30% |
 | 5 | Perfumy ratują firmę | 🟢 | 23% przychodów → 31% zysku brutto, marża 44,5% |
@@ -121,7 +129,7 @@ Kluczowe wyzwanie projektu: OpEx w źródle jest na poziomie miesięcznym, ale p
 
 ## Dane
 
-Dataset jest w pełni syntetyczny, wygenerowany algorytmicznie w Pythonie z celowo wbudowanymi wzorcami biznesowymi (sezonowość, struktura marż, różnice B2B/B2C, koszty kanałów). Szczegóły w arkuszu README pliku xlsx oraz w `docs/Luna_Beauty_Case_Brief.pdf`.
+Dataset jest w pełni syntetyczny, wygenerowany algorytmicznie w Pythonie z celowo wbudowanymi wzorcami biznesowymi (sezonowość, struktura marż, różnice B2B/B2C, koszty kanałów). Szczegóły w arkuszu README pliku xlsx.
 
 | Arkusz | Opis | Wierszy |
 |--------|------|---------|
